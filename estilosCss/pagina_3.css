@@ -1,0 +1,105 @@
+.contenedor{
+    background-color: rgb(67, 69, 71);
+    display: grid;
+    
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 0fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 0fr;
+    grid-template-areas:"header header header"
+                        "caja1 caja2 caja3"
+                        "caja1 caja4 caja5"
+                        "caja6 caja7 caja5"
+                        "caja8 caja9 caja10"
+                        "caja11 caja9 caja12"
+                        "caja13 caja14 caja15"
+                        "caja16 caja17 caja18"
+                        "caja16 caja19 caja20"
+                        "footer footer footer";
+}
+.header{
+    grid-area: header;
+    background-image: url("../img/fondo.jpeg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    font-family: Copperplate Gothic Boldk;
+    padding-top: 31px;
+}
+.caja1{grid-area: caja1;}
+.caja2{grid-area: caja2;}
+.caja3{grid-area: caja3;}
+.caja4{grid-area: caja4;}
+.caja5{grid-area: caja5;}
+.caja6{grid-area: caja6;}
+.caja7{grid-area: caja7;}
+.caja8{grid-area: caja8;}
+.caja9{grid-area: caja9;}
+.caja10{grid-area: caja10;}
+.caja11{grid-area: caja11;}
+.caja12{grid-area: caja12;}
+.caja13{grid-area: caja13;}
+.caja14{grid-area: caja14;}
+.caja15{grid-area: caja15;}
+.caja16{grid-area: caja16;}
+.caja17{grid-area: caja17;}
+.caja18{grid-area: caja18;}
+.caja19{grid-area: caja19;}
+.caja20{grid-area: caja20;}
+.navbar-toggler{
+    border-color: white !important;
+}
+.caja1, .caja2, .caja3, .caja4, .caja5, .caja6, .caja7, .caja8, .caja9, .caja10, .caja11, .caja12, .caja13, .caja14, .caja15, .caja16, .caja17, .caja18, .caja19, .caja20{
+    overflow: hidden;
+    padding: 10px;
+}
+.caja1 img, .caja2 img, .caja3 img, .caja4 img, .caja5 img, .caja6 img, .caja7 img, .caja8 img, .caja9 img, .caja10 img, .caja11 img, .caja12 img, .caja13 img, .caja14 img, .caja15 img, .caja16 img, .caja17 img, .caja18 img, .caja19 img, .caja20 img{
+    width: 100%;
+   height: 100%;
+   object-fit: fill;
+   display: block;
+}
+.footer{
+    grid-area: footer;
+    text-align: left;
+    padding-left: 10px;
+    padding-top: 10px;
+    font-size: 10px;
+    width: 100%;
+    height: 50px;
+    background-image: url("../img/fondo.jpeg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+@media (max-width: 768px){
+    .contenedor{
+        grid-template-columns: 1fr;
+        grid-template-rows: auto 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr auto;
+        grid-template-areas:
+            "header"
+            "caja1"
+            "caja2"
+            "caja3"
+            "caja4"
+            "caja5"
+            "caja6"
+            "caja7"
+            "caja8"
+            "caja9"
+            "caja10"
+            "caja11"
+            "caja12"
+            "caja13"
+            "caja14"
+            "caja15"
+            "caja16"
+            "caja17"
+            "caja18"
+            "caja19"
+            "caja20"
+            "footer";
+    }
+    .footer{
+        font-size: 11px;
+        text-align: center;
+    }
+}
